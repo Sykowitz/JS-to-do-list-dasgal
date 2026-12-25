@@ -115,7 +115,65 @@
 //
 //
 //
-const input = document.querySelector("#input");
-const inputContainer = document.querySelector("#button-container");
 
-const text = input.value;
+//to do section____________________________________
+
+// const input = document.querySelector("#input");
+// const inputContainer = document.querySelector("#list-container");
+// const btn = document.querySelector("#btn");
+// const jobCounter = document.querySelector("#job-counter");
+// let number = 0;
+// jobCounter.textContent = number;
+
+// btn.addEventListener("click", function () {
+//   if (input.value.trim() === "") {
+//     return;
+//   }
+
+//   number += 1;
+//   jobCounter.textContent = number;
+//   const text = input.value.trim();
+
+//   const list = document.createElement("li");
+//   list.classList.add("todo-item");
+
+//   const label = document.createElement("p");
+//   label.classList.add("label");
+
+//   const remove = document.createElement("button");
+//   remove.classList.add("remove");
+//   label.textContent = text;
+
+//   list.appendChild(label);
+//   list.appendChild(remove);
+//   remove.textContent = "remove";
+
+//   //   list.textContent = text;
+//   inputContainer.appendChild(list);
+//   input.value = "";
+
+//   remove.addEventListener("click", function () {
+//     list.remove();
+//     number -= 1;
+//     jobCounter.textContent = number;
+//   });
+// });
+//__________________________________________________
+
+const jobCounter = document.querySelector("#job-counter");
+let number = 0;
+jobCounter.textContent = number;
+
+let products = [
+  { name: "Дэвтэр", price: 2500 },
+  { name: "Бал", price: 1500 },
+  { name: "Харандаа", price: 3500 },
+  { name: "Ном", price: 4000 },
+  { name: "Цүнх", price: 5000 },
+  { name: "Шугам", price: 4500 },
+];
+for (const product of products) {
+  for (const item in product) {
+    console.log(item + " : " + product[item]);
+  }
+}

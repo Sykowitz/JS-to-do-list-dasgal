@@ -42,15 +42,6 @@ section {
   font-weight: 600;
 }
 
-#btn {
-  border: 0;
-  border-radius: 12px;
-  padding: 12px 24px;
-  font-size: 24px;
-  font-weight: 600;
-  color: black;
-  background-color: rgb(255, 221, 0);
-}
 /* Exercise 2_______________________________________________- */
 
 .card {
@@ -170,10 +161,68 @@ section {
 }
 
 .input-btn {
-  height: 100%;
-  padding: 0px 24px;
+  padding: 12px 24px;
   border-radius: 8px;
   border: 0;
   background-color: rgb(255, 221, 0);
   font-weight: 600;
+  font-size: 16px;
+}
+
+.todo-item {
+  background-color: #2e2f39;
+  list-style-type: none;
+  padding: 12px 12px 12px 24px;
+  margin-top: 12px;
+  border-radius: 8px;
+  display: flex;
+}
+
+.label {
+  color: #f5f5f5;
+  font-weight: 300;
+  width: 100%;
+}
+
+.remove {
+  color: lightcoral;
+  background: transparent;
+  border: 0;
+  font-size: 14px;
+}
+
+.lane {
+  display: flex;
+  gap: 8px;
+}
+
+.product {
+  background-color: #2e2f39;
+  padding: 12px;
+  border-radius: 8px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 200px;
+}
+
+.product-title {
+  color: #f5f5f5;
+  font-weight: 600;
+}
+
+.product-text {
+  color: rgb(255, 221, 0);
+  font-weight: 400;
+}
+
+.product-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.line {
+  width: 100%;
 }

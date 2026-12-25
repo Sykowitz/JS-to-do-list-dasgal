@@ -7,12 +7,12 @@
 // fruits.appendChild(apple);
 // fruits.appendChild(banana);
 
-//2
-// const colors = document.querySelector("#colors");
-// let red = document.createElement("li");
+2;
+const colors = document.querySelector("#colors");
+let red = document.createElement("li");
 
-// function addColor(name) {
-//   return (name, "Энэ өнгийг листээр харуулна");
-// }
+function addColor(name) {
+  return (name, "Энэ өнгийг листээр харуулна");
+}
 
-// colors.appendChild(red);
+colors.appendChild(red);
